@@ -1,0 +1,11 @@
+.indicador {
+  padding: 8px;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.vermelho { background: red; }
+.marrom { background: brown; }
+.verde { background: green; }

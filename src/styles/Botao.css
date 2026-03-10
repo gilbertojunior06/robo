@@ -1,0 +1,52 @@
+.botao {
+  min-width: 120px;   /* largura mínima */
+  padding: 12px 20px; /* altura e espaçamento interno */
+  border-radius: 12px; /* cantos arredondados */
+  border: 2px solid #aaa;
+  background: linear-gradient(145deg, #444, #222); /* efeito metálico */
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+
+  box-shadow: inset -2px -2px 4px rgba(255,255,255,0.3),
+              inset 2px 2px 4px rgba(0,0,0,0.6),
+              0 4px 8px rgba(0,0,0,0.8);
+}
+
+.botao:hover {
+  filter: brightness(1.2);
+  box-shadow: 0 0 10px rgba(255,255,255,0.6),
+              inset 2px 2px 6px rgba(255,255,255,0.3);
+}
+
+.botao:active {
+  transform: scale(0.97);
+  box-shadow: inset 2px 2px 6px rgba(0,0,0,0.8);
+}
+
+/* Variações de cor */
+.botao-laranja {
+  background: linear-gradient(145deg, #ff6600, #cc3300);
+}
+
+.botao-preto {
+  background: linear-gradient(145deg, #333, #000);
+}
+
+.botao-verde {
+  background: linear-gradient(145deg, #33cc33, #006600);
+}
+
+.botao-roxo {
+  background: linear-gradient(145deg, #9933ff, #330066);
+}
+
+.botao-azul {
+  background: linear-gradient(145deg, #3399ff, #003366);
+}
+
+.botao-vermelho {
+  background: linear-gradient(145deg, #ff3333, #660000);
+}
